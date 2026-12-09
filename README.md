@@ -186,6 +186,7 @@
 - (*ICLR'24*) ToolChain*: Efficient Action Space Navigation in Large Language Models with A* Search [[📝 Paper](https://arxiv.org/abs/2310.13227)] 
 - (*ICLR'25*) Tool-Planner: Task Planning with Clusters across Multiple Tools [[📝 Paper](https://arxiv.org/abs/2406.03807)] [[💻 Code](https://github.com/OceannTwT/Tool-Planner)] 
 - (*Arxiv'25*) MCP-Zero: Active Tool Discovery for Autonomous LLM Agents [[📝 Paper](https://arxiv.org/abs/2506.01056)][[💻 Code](https://github.com/xfey/MCP-Zero)]
+- (*Arxiv'26*) Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization [[📝 Paper](https://arxiv.org/abs/2609.34151)]
 
 
 #### 1.4.3 📌 Tool Functionality Optimisation 
