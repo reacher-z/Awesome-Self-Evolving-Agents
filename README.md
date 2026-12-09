@@ -196,6 +196,7 @@
 
 
 ### 1.5 🧰 Unified Optimization
+- (*Arxiv'26*) Aspire: Can Models Self-Evolve from Vague Goals? [[📝 Paper](https://arxiv.org/abs/2608.31111)] [[🌐 Project](https://self-developing-agents.github.io/)]
 - (*Arxiv'25*) Building Self-Evolving Agents via Experience-Driven Lifelong Learning: A Framework and Benchmark [[📝 Paper](https://arxiv.org/abs/2508.19005)] [[💻 Code](https://github.com/ECNU-ICALK/ELL-StuLife)]
 - (*Arxiv'25*) EvoAgent: Self-evolving Agent with Continual World Model for Long-Horizon Tasks [[📝 Paper](https://arxiv.org/abs/2502.05907)]
 
